@@ -1,6 +1,6 @@
 Welcome to the Gerbil Time Tracker wiki!
 
-## Interface
+# Interface
 Gerbil aims to be minimalist and easy to use. 
 
 ![Gerbil main window](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/interface.png)
@@ -12,7 +12,9 @@ The main and only window is divided in several areas, from top to bottom:
 * <ins>task list:</ins> list of the tasks belonging to the selected day
 * <ins>totals:</ins> an overview of the totals for the day
 
-## Usage
+# Usage
+
+## Tasks
 ### Starting a new task
 When the window opens the new task field will be automatically focused. Just begin writing and then either click on the green start button or press enter to begin tracking.
 
@@ -26,3 +28,18 @@ Clicking on the red stop button next to the current task name will stop tracking
 
 ### Switching to a different task
 Typing a new task name and either clicking on the switch task button or pressing enter will stop tracking for the current task and begin tracking the new task.
+
+### Resuming a previous task
+After typing something on the new task field, if any other previously tracked task matches that string a dropdown will be displayed. Clicking on the desired entry or selecting it with the arrow keys and then pressing enter will resume that task instead of creating a new one.
+
+## Task list
+The task list displays all the task tracked in the selected date. 
+
+### Editing a task
+To edit select it using tab and press enter or double click the task to open the editing form. Change the values as desired then press Save.
+
+### Deleting a task
+To delete a task select it using tab and press delete, or double click the task and then press Delete.
+
+## Totals
+The totals overview displays all the current date's tasks and their totals. The totals are displayed in hours and rounded to the quarter.
