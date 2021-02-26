@@ -23,7 +23,7 @@ To install Gerbil head over to the [Releases Page](https://github.com/kaisentlai
 # Tray icon
 When closing or minimizing the window, Gerbil will keep running in the background. To exit the application, click on the tray icon and select "Quit". To reopen the window, select "Open".
 
-[Tray icon example](https://github.com/kaisentlaia/gerbil-time-tracker/blob/master/screenshots/tray.png?raw=true)
+![Tray icon example](https://github.com/kaisentlaia/gerbil-time-tracker/blob/master/screenshots/tray.png?raw=true)
 
 # Usage
 
