@@ -29,7 +29,6 @@ When closing or minimizing the window, Gerbil will keep running in the backgroun
 ### Starting a new task
 When the window opens the new task field will be automatically focused. Just begin writing and then either click on the green start button or press enter to begin tracking.
 
-![Empty day](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/empty%20day.png)
 ![Typing the name of a new task](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/new%20task.png)
 
 ### Stopping the tracker
@@ -49,13 +48,12 @@ After typing something on the new task field, if any other previously tracked ta
 ![Resume a previous task](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/switch%20task.png)
 
 ## Task list
-The task list displays all the task tracked in the selected date. 
-
-![Task selected](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/select%20task.png)
-![Task editing](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/edit%20task.png)
+The task list displays all the task tracked in the selected date. Through the task list it's possible to edit and delete previously tracked tasks.
 
 ### Editing a task
 To edit select it using tab and press enter or double click the task to open the editing form. Change the values as desired then press Save.
+![Task selected](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/select%20task.png)
+![Task editing](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/edit%20task.png)
 
 ### Deleting a task
 To delete a task select it using tab and press delete, or double click the task and then press Delete.
