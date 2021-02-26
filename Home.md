@@ -17,6 +17,9 @@ The main and only window is divided in several areas, from top to bottom:
 * <ins>task list:</ins> list of the tasks belonging to the selected day
 * <ins>totals:</ins> an overview of the totals for the day
 
+# Installation
+To install Gerbil head over to the [Releases Page](https://github.com/kaisentlaia/gerbil-time-tracker/releases) and download the appropriate version for your OS. 
+
 # Tray icon
 When closing or minimizing the window, Gerbil will keep running in the background. To exit the application, click on the tray icon and select "Quit". To reopen the window, select "Open".
 
