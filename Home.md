@@ -54,6 +54,7 @@ The task list displays all the task tracked in the selected date. Through the ta
 
 ### Editing a task
 To edit select it using tab and press enter or double click the task to open the editing form. Change the values as desired then press Save.
+
 ![Task selected](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/select%20task.png)
 ![Task editing](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/edit%20task.png)
 
