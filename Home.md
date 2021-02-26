@@ -1,8 +1,19 @@
 Welcome to the Gerbil Time Tracker wiki!
 
+## Interface
 Gerbil aims to be minimalist and easy to use. The main and only window is divided in several areas, from top to bottom:
 * <ins>controls:</ins> controls and toggles
 * <ins>active task:</ins> the active task's name and the stop button
 * <ins>new task:</ins> field to input a task name and the button to start/switch task
 * <ins>task list:</ins> list of the tasks belonging to the selected day
 * <ins>totals:</ins> an overview of the totals for the day
+
+## Usage
+### Starting a new task
+When the window opens the new task field will be automatically focused. Just begin writing and then either click on the green start button or press enter to begin tracking.
+
+### Switching to a different task
+Typing a new task name and either clicking on the switch task button or pressing enter will stop tracking for the current task and begin tracking the new task.
+
+### Stopping the tracker
+Clicking on the red stop button next to the current task name will stop tracking for that task.
