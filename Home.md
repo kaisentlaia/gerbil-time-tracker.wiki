@@ -1,7 +1,9 @@
 Welcome to the Gerbil Time Tracker wiki!
 
 # About
-Gerbil is a stand alone application that runs out of the box. It doesn't require accounts, logins and other nuisances. If you want your task list stored on the cloud, you'll have to do it yourself. Gerbil will store data on your PC like any good old-fashioned desktop application.
+Gerbil is a stand alone application that runs out of the box, no strings attached. It doesn't require accounts, logins and other nuisances. 
+
+If you want your task list stored on the cloud, you'll have to do it yourself: Gerbil will store data on your PC like any good old-fashioned desktop application.
 
 # Interface
 Gerbil aims to be minimalist and easy to use. 
