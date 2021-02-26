@@ -16,8 +16,13 @@ The main and only window is divided in several areas, from top to bottom:
 ### Starting a new task
 When the window opens the new task field will be automatically focused. Just begin writing and then either click on the green start button or press enter to begin tracking.
 
-### Switching to a different task
-Typing a new task name and either clicking on the switch task button or pressing enter will stop tracking for the current task and begin tracking the new task.
+![Empty day](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/empty%20day.png)
+![Typing the name of a new task](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/new%20task.png)
 
 ### Stopping the tracker
 Clicking on the red stop button next to the current task name will stop tracking for that task.
+
+![Task running](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/task%20running.png)
+
+### Switching to a different task
+Typing a new task name and either clicking on the switch task button or pressing enter will stop tracking for the current task and begin tracking the new task.
