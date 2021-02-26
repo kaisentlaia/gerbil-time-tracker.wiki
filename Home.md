@@ -34,11 +34,19 @@ Clicking on the red stop button next to the current task name will stop tracking
 ### Switching to a different task
 Typing a new task name and either clicking on the switch task button or pressing enter will stop tracking for the current task and begin tracking the new task.
 
+![Switch to new task](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/switch%20new%20task.png)
+![Task switched](https://github.com/kaisentlaia/gerbil-time-tracker/blob/master/screenshots/task%20switched.png?raw=true)
+
 ### Resuming a previous task
 After typing something on the new task field, if any other previously tracked task matches that string a dropdown will be displayed. Clicking on the desired entry or selecting it with the arrow keys and then pressing enter will resume that task instead of creating a new one.
 
+![Resume a previous task](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/switch%20task.png)
+
 ## Task list
 The task list displays all the task tracked in the selected date. 
+
+![Task selected](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/select%20task.png)
+![Task editing](https://raw.githubusercontent.com/kaisentlaia/gerbil-time-tracker/master/screenshots/edit%20task.png)
 
 ### Editing a task
 To edit select it using tab and press enter or double click the task to open the editing form. Change the values as desired then press Save.
